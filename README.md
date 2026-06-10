@@ -1,2 +1,2 @@
 # foo
-This is my foo repo
+This is the foo repo
